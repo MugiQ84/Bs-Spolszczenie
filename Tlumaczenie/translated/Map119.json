@@ -729,7 +729,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Och, co cię tu sprowadza?"
+                                "「Och, co cię tu sprowadza?」"
                             ]
                         },
                         {
@@ -774,7 +774,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Przed chwilą \\c[2]dusza młodej rycerki błąkała się\\c[0], zdaje\nsię. Zajęłam się nią."
+                                "「Przed chwilą zdawało mi się, że \\c[2]dusza młodej\n rycerki błąkała się\\c[0]. Zajęłam się nią.」"
                             ]
                         },
                         {
@@ -798,7 +798,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Taka młoda, a taka żałosna. Jako że byłam człowiekiem,\naż za dobrze to rozumiem."
+                                "「Taka młoda, szkoda jej. Ja też byłam człowiekiem,\n więc aż za dobrze to rozumiem.」"
                             ]
                         },
                         {
@@ -822,7 +822,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Gdyby tylko miała ciało, mogłabym ją wskrzesić moją\nmagią… ale wygląda na to, że zostało spalone \\c[2]smoczym\nogniem\\c[0]."
+                                "「Gdyby tylko miała ciało, mogłabym ją\n wskrzesić magią… ale wygląda na to, że zostało\n spalone \\c[2]smoczym ogniem\\c[0].」"
                             ]
                         },
                         {
@@ -846,7 +846,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Gdybym miała \\c[2]prochy\\c[0] i \\c[2]mackę krakena\\c[0], mogłabym jakoś\nodtworzyć ciało…"
+                                "「Gdybym miała \\c[2]prochy\\c[0] i\n \\c[2]mackę krakena\\c[0], mógłbym jakoś\n odtworzyć ciało…」"
                             ]
                         },
                         {
@@ -892,7 +892,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Chi chi chi… dasz sobie z tym radę?"
+                                "「Khe khe… dasz sobie z tym radę?」"
                             ]
                         },
                         {
@@ -977,7 +977,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Gyaa…!?"
+                                "「Gyaa…!?」"
                             ]
                         },
                         {
@@ -1857,7 +1857,7 @@
                             "code": 401,
                             "indent": 4,
                             "parameters": [
-                                "「Khe khe… dasz radę sobie z tym poradzić?」"
+                                "「Khe khe… dasz sobie z tym radę?」"
                             ]
                         },
                         {
@@ -2142,7 +2142,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "「Przed chwilą zdawało się, że \\c[2]dusza młodej\n kobiety-rycerza błąkała się\\c[0]. Zaopiekowałam się nią.」"
+                                "「Przed chwilą zdawało mi się, że \\c[2]dusza młodej\n rycerki błąkała się\\c[0]. Zajęłam się nią.」"
                             ]
                         },
                         {
@@ -2166,7 +2166,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "「Taka młoda, szkoda jej. Ja, która byłam człowiekiem,\n rozumiem to aż za dobrze.」"
+                                "「Taka młoda, szkoda jej. Ja też byłam człowiekiem,\n więc aż za dobrze to rozumiem.」"
                             ]
                         },
                         {
@@ -2190,7 +2190,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "「Gdyby tylko było ciało, mogłabym je wskrzesić moją\n magią… ale najwyraźniej zostało \\c[2]spalone ogniem smoka\\c[0].」"
+                                "「Gdyby tylko miała ciało, mogłabym ją\n wskrzesić magią… ale wygląda na to, że zostało\n spalone \\c[2]smoczym ogniem\\c[0].」"
                             ]
                         },
                         {
@@ -2214,7 +2214,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "「Gdybym miała \\c[2]prochy\\c[0] i \\c[2]mackę krakena\\c[0], mogłabym jakoś\n zregenerować ciało……」"
+                                "「Gdybym miała \\c[2]prochy\\c[0] i\n \\c[2]mackę krakena\\c[0], mogłabym jakoś\n odtworzyć ciało…」"
                             ]
                         },
                         {
@@ -2260,7 +2260,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "「Khe khe… dasz radę sobie z tym poradzić?」"
+                                "「Khe khe… dasz sobie z tym radę?」"
                             ]
                         },
                         {
@@ -2490,7 +2490,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "O? Co cię tu sprowadza?"
+                                "「Och, co cię tu sprowadza?」"
                             ]
                         },
                         {
@@ -2535,7 +2535,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Dobrze, że Joanna odżyła. To, jak teraz potoczy się jej\nżycie, zależy od ciebie."
+                                "「Dobrze, że Joanna odżyła. To, jak potoczy się jej\n życie, zależy teraz od ciebie.」"
                             ]
                         },
                         {
@@ -2559,7 +2559,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Nie daj jej znowu umrzeć."
+                                "「Nie daj jej znowu umrzeć.」"
                             ]
                         },
                         {
@@ -2596,7 +2596,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Hihihi… poradzisz sobie z nią?"
+                                "「Hihihi… poradzisz sobie z nią?」"
                             ]
                         },
                         {
@@ -2681,7 +2681,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Aaaa…!?"
+                                "「Aaaa…!?」"
                             ]
                         },
                         {

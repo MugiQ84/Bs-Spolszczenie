@@ -1376,7 +1376,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Wróżka A (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Wróżka A (Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -1676,7 +1676,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Wróżka B (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Wróżka B (Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -1892,7 +1892,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Wróżka C (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Wróżka C (Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -2108,7 +2108,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Leaf (Ofiarowanie Dusz)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Leaf\n(Ofiarowanie Dusz)\\c[0]?"
                             ]
                         },
                         {
@@ -2324,7 +2324,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Leaf (Ofiarowanie Dusz 2)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Leaf\n(Ofiarowanie Dusz 2)\\c[0]?"
                             ]
                         },
                         {
@@ -2540,7 +2540,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Leaf (Hotel)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Leaf (Hotel)\\c[0]?"
                             ]
                         },
                         {
@@ -2756,7 +2756,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Dorota (Uwięzienie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Dorota (Uwięzienie)\\c[0]?"
                             ]
                         },
                         {
@@ -2972,7 +2972,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Dorota (Nagroda)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Dorota (Nagroda)\\c[0]?"
                             ]
                         },
                         {
@@ -3188,7 +3188,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Dorota (Ofiarowanie Dusz)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Dorota\n(Ofiarowanie Dusz)\\c[0]?"
                             ]
                         },
                         {
@@ -3404,7 +3404,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Dorota (Ofiarowanie Dusz 2)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Dorota\n(Ofiarowanie Dusz 2)\\c[0]?"
                             ]
                         },
                         {
@@ -3620,7 +3620,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Dorota (Hotel)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Dorota (Hotel)\\c[0]?"
                             ]
                         },
                         {
@@ -3836,7 +3836,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elma (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elma (Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -4052,7 +4052,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elma (Uwięzienie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elma (Uwięzienie)\\c[0]?"
                             ]
                         },
                         {
@@ -4268,7 +4268,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elma (Podziękowanie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elma (Podziękowanie)\\c[0]?"
                             ]
                         },
                         {
@@ -4484,7 +4484,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elma (Ofiarowanie Dusz)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elma\n(Ofiarowanie Dusz)\\c[0]?"
                             ]
                         },
                         {
@@ -4700,7 +4700,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elma (Ofiarowanie Dusz 2)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elma\n(Ofiarowanie Dusz 2)\\c[0]?"
                             ]
                         },
                         {
@@ -4916,7 +4916,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Dorota (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Dorota (Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -5132,7 +5132,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Wiktoria (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Wiktoria (Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -5348,7 +5348,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Wiktoria (Uwięzienie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Wiktoria (Uwięzienie)\\c[0]?"
                             ]
                         },
                         {
@@ -5564,7 +5564,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Wiktoria (Za Zgodą)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Wiktoria (Za Zgodą)\\c[0]?"
                             ]
                         },
                         {
@@ -5780,7 +5780,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elma (Hotel)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elma (Hotel)\\c[0]?"
                             ]
                         },
                         {
@@ -5996,7 +5996,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Wiktoria (Hotel)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Wiktoria (Hotel)\\c[0]?"
                             ]
                         },
                         {
@@ -6212,7 +6212,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Wiktoria (Ofiarowanie Dusz)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Wiktoria\n(Ofiarowanie Dusz)\\c[0]?"
                             ]
                         },
                         {
@@ -6428,7 +6428,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Wiktoria (Ofiarowanie Dusz 2)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Wiktoria\n(Ofiarowanie Dusz 2)\\c[0]?"
                             ]
                         },
                         {
@@ -6644,7 +6644,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Goose (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Goose (Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -7015,7 +7015,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Goose (Uwięzienie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Goose (Uwięzienie)\\c[0]?"
                             ]
                         },
                         {
@@ -7231,7 +7231,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Goose (Za Zgodą)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Goose (Za Zgodą)\\c[0]?"
                             ]
                         },
                         {
@@ -7447,7 +7447,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Goose (Ofiarowanie Dusz)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Goose\n(Ofiarowanie Dusz)\\c[0]?"
                             ]
                         },
                         {
@@ -7663,7 +7663,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Goose (Ofiarowanie Dusz 2)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Goose\n(Ofiarowanie Dusz 2)\\c[0]?"
                             ]
                         },
                         {
@@ -7879,7 +7879,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Goose (Hotel)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Goose (Hotel)\\c[0]?"
                             ]
                         },
                         {
@@ -8095,7 +8095,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elżbieta (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elżbieta (Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -8311,7 +8311,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elżbieta (Uwięzienie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elżbieta (Uwięzienie)\\c[0]?"
                             ]
                         },
                         {
@@ -8527,7 +8527,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elżbieta (Nagroda)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elżbieta (Nagroda)\\c[0]?"
                             ]
                         },
                         {
@@ -8743,7 +8743,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elżbieta (Ofiarowanie Dusz)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elżbieta\n(Ofiarowanie Dusz)\\c[0]?"
                             ]
                         },
                         {
@@ -8959,7 +8959,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elżbieta (Ofiarowanie Dusz 2)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elżbieta\n(Ofiarowanie Dusz 2)\\c[0]?"
                             ]
                         },
                         {
@@ -9175,7 +9175,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elżbieta (Hotel)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elżbieta (Hotel)\\c[0]?"
                             ]
                         },
                         {
@@ -9391,7 +9391,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Katarzyna (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Katarzyna (Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -9607,7 +9607,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Katarzyna (Uwięzienie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Katarzyna\n(Uwięzienie)\\c[0]?"
                             ]
                         },
                         {
@@ -9823,7 +9823,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Katarzyna (Za Zgodą)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Katarzyna (Za Zgodą)\\c[0]?"
                             ]
                         },
                         {
@@ -10039,7 +10039,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Katarzyna (Ofiarowanie Dusz)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Katarzyna\n(Ofiarowanie Dusz)\\c[0]?"
                             ]
                         },
                         {
@@ -10255,7 +10255,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Katarzyna (Ofiarowanie Dusz 2)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Katarzyna\n(Ofiarowanie Dusz 2)\\c[0]?"
                             ]
                         },
                         {
@@ -10471,7 +10471,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Katarzyna (Hotel)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Katarzyna (Hotel)\\c[0]?"
                             ]
                         },
                         {
@@ -10687,7 +10687,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Joanna (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Joanna (Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -10903,7 +10903,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Joanna (Uwięzienie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Joanna (Uwięzienie)\\c[0]?"
                             ]
                         },
                         {
@@ -11119,7 +11119,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Joanna (Za Zgodą)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Joanna (Za Zgodą)\\c[0]?"
                             ]
                         },
                         {
@@ -11335,7 +11335,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Joanna (Ofiarowanie Dusz)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Joanna\n(Ofiarowanie Dusz)\\c[0]?"
                             ]
                         },
                         {
@@ -11551,7 +11551,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Joanna (Ofiarowanie Dusz 2)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Joanna\n(Ofiarowanie Dusz 2)\\c[0]?"
                             ]
                         },
                         {
@@ -11767,7 +11767,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Joanna (Hotel)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Joanna (Hotel)\\c[0]?"
                             ]
                         },
                         {
@@ -11983,7 +11983,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Miranda (Uwięzienie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Miranda (Uwięzienie)\\c[0]?"
                             ]
                         },
                         {
@@ -12199,7 +12199,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Miranda (Ofiarowanie Dusz)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Miranda\n(Ofiarowanie Dusz)\\c[0]?"
                             ]
                         },
                         {
@@ -12415,7 +12415,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Miranda (Ofiarowanie Dusz 2)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Miranda\n(Ofiarowanie Dusz 2)\\c[0]?"
                             ]
                         },
                         {
@@ -12631,7 +12631,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Miranda (Hotel)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Miranda (Hotel)\\c[0]?"
                             ]
                         },
                         {
@@ -12847,7 +12847,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Czerwony Kapturek (Gwałt we Śnie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Czerwony Kapturek\n(Gwałt we Śnie)\\c[0]?"
                             ]
                         },
                         {
@@ -13063,7 +13063,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Czerwony Kapturek (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Czerwony Kapturek\n(Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -13279,7 +13279,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Czerwony Kapturek (Prostytucja)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Czerwony Kapturek\n(Prostytucja)\\c[0]?"
                             ]
                         },
                         {
@@ -13495,7 +13495,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Alicja (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Alicja (Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -13711,7 +13711,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Alicja (Nagroda)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Alicja (Nagroda)\\c[0]?"
                             ]
                         },
                         {
@@ -13927,7 +13927,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Alicja (Za Zgodą)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Alicja (Za Zgodą)\\c[0]?"
                             ]
                         },
                         {
@@ -14143,7 +14143,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]La Belle (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]La Belle (Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -14359,7 +14359,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]La Belle (Uwięzienie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]La Belle (Uwięzienie)\\c[0]?"
                             ]
                         },
                         {
@@ -14575,7 +14575,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Żabia Księżniczka (Za Zgodą)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Żabia Księżniczka\n(Za Zgodą)\\c[0]?"
                             ]
                         },
                         {
@@ -14791,7 +14791,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Syrenia Księżniczka (Za Zgodą)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Syrenia Księżniczka\n(Za Zgodą)\\c[0]?"
                             ]
                         },
                         {
@@ -15007,7 +15007,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Roszpunka (Za Zgodą)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Roszpunka (Za Zgodą)\\c[0]?"
                             ]
                         },
                         {
@@ -15223,7 +15223,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Snow White (Za Zgodą)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Snow White (Za Zgodą)\\c[0]?"
                             ]
                         },
                         {
@@ -15439,7 +15439,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Kopciuszek (Odwrotny Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Kopciuszek\n(Odwrotny Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -15655,7 +15655,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Mary Sue (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Mary Sue (Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -15871,7 +15871,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Czerwony Kapturek (Ofiarowanie Dusz)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Czerwony Kapturek\n(Ofiarowanie Dusz)\\c[0]?"
                             ]
                         },
                         {
@@ -16087,7 +16087,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Czerwony Kapturek (Ofiarowanie Dusz 2)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Czerwony Kapturek\n(Ofiarowanie Dusz 2)\\c[0]?"
                             ]
                         },
                         {
@@ -16303,7 +16303,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Czerwony Kapturek (Hotel)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Czerwony Kapturek\n(Hotel)\\c[0]?"
                             ]
                         },
                         {
@@ -16658,7 +16658,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Małgosia (Za Zgodą)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Małgosia (Za Zgodą)\\c[0]?"
                             ]
                         },
                         {
@@ -16874,7 +16874,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Kopciuszek (Za Zgodą)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Kopciuszek (Za Zgodą)\\c[0]?"
                             ]
                         },
                         {
@@ -17090,7 +17090,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Jaś (Za Zgodą)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Jaś (Za Zgodą)\\c[0]?"
                             ]
                         },
                         {
@@ -17238,7 +17238,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Jaś i Małgosia (Oboje)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Jaś i Małgosia\n(Oboje)\\c[0]?"
                             ]
                         },
                         {
@@ -17454,7 +17454,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Jaś i Małgosia (Oboje)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Jaś i Małgosia\n(Oboje)\\c[0]?"
                             ]
                         },
                         {
@@ -17670,7 +17670,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Marianna (Prostytucja)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Marianna\n(Prostytucja)\\c[0]?"
                             ]
                         },
                         {
@@ -17886,7 +17886,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Marianna (Gwałt)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Marianna (Gwałt)\\c[0]?"
                             ]
                         },
                         {
@@ -18102,7 +18102,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Marianna (Uwięzienie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Marianna (Uwięzienie)\\c[0]?"
                             ]
                         },
                         {
@@ -18318,7 +18318,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Baphomet (Przymierze)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Baphomet (Przymierze)\\c[0]?"
                             ]
                         },
                         {
@@ -18534,7 +18534,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Baphomet (Przymierze 2)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Baphomet\n(Przymierze 2)\\c[0]?"
                             ]
                         },
                         {
@@ -18750,7 +18750,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Leaf (Zabawa w Wodzie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Leaf\n(Zabawa w Wodzie)\\c[0]?"
                             ]
                         },
                         {
@@ -18966,7 +18966,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elma (Zabawa w Wodzie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elma\n(Zabawa w Wodzie)\\c[0]?"
                             ]
                         },
                         {
@@ -19182,7 +19182,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Joanna i Katarzyna (Zabawa w Wodzie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Joanna i Katarzyna\n(Zabawa w Wodzie)\\c[0]?"
                             ]
                         },
                         {
@@ -19330,7 +19330,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Joanna i Katarzyna (Zabawa w Wodzie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Joanna i Katarzyna\n(Zabawa w Wodzie)\\c[0]?"
                             ]
                         },
                         {
@@ -19546,7 +19546,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Wiktoria (Zabawa w Wodzie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Wiktoria\n(Zabawa w Wodzie)\\c[0]?"
                             ]
                         },
                         {
@@ -19762,7 +19762,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Czerwony Kapturek (Zabawa w Wodzie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Czerwony Kapturek\n(Zabawa w Wodzie)\\c[0]?"
                             ]
                         },
                         {
@@ -19978,7 +19978,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Dorota (Zabawa w Wodzie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Dorota\n(Zabawa w Wodzie)\\c[0]?"
                             ]
                         },
                         {
@@ -20194,7 +20194,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Goose (Zabawa w Wodzie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Goose\n(Zabawa w Wodzie)\\c[0]?"
                             ]
                         },
                         {
@@ -20410,7 +20410,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Miranda (Zabawa w Wodzie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Miranda\n(Zabawa w Wodzie)\\c[0]?"
                             ]
                         },
                         {
@@ -20626,7 +20626,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elżbieta (Zabawa w Wodzie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elżbieta\n(Zabawa w Wodzie)\\c[0]?"
                             ]
                         },
                         {
@@ -20842,7 +20842,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Leaf (Indywidualne Zakończenie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Leaf\n(Indywidualne Zakończenie)\\c[0]?"
                             ]
                         },
                         {
@@ -21058,7 +21058,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elma (Indywidualne Zakończenie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elma\n(Indywidualne Zakończenie)\\c[0]?"
                             ]
                         },
                         {
@@ -21274,7 +21274,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Joanna (Indywidualne Zakończenie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Joanna\n(Indywidualne Zakończenie)\\c[0]?"
                             ]
                         },
                         {
@@ -21490,7 +21490,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Katarzyna (Indywidualne Zakończenie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Katarzyna\n(Indywidualne Zakończenie)\\c[0]?"
                             ]
                         },
                         {
@@ -21706,7 +21706,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Wiktoria (Indywidualne Zakończenie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Wiktoria\n(Indywidualne Zakończenie)\\c[0]?"
                             ]
                         },
                         {
@@ -21922,7 +21922,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Dorota (Indywidualne Zakończenie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Dorota\n(Indywidualne Zakończenie)\\c[0]?"
                             ]
                         },
                         {
@@ -22138,7 +22138,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Goose (Indywidualne Zakończenie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Goose\n(Indywidualne Zakończenie)\\c[0]?"
                             ]
                         },
                         {
@@ -22354,7 +22354,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Miranda (Indywidualne Zakończenie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Miranda\n(Indywidualne Zakończenie)\\c[0]?"
                             ]
                         },
                         {
@@ -22570,7 +22570,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Elżbieta (Indywidualne Zakończenie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Elżbieta\n(Indywidualne Zakończenie)\\c[0]?"
                             ]
                         },
                         {
@@ -22786,7 +22786,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przywołać wspomnienie \\c[2]Czerwony Kapturek (Indywidualne Zakończenie)\\c[0]?"
+                                "Przywołać wspomnienie: \\c[2]Czerwony Kapturek\n(Indywidualne Zakończenie)\\c[0]?"
                             ]
                         },
                         {
