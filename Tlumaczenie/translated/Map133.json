@@ -1685,7 +1685,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Mhmhmh! Ty, za dużo grzechów! Skazuję!」"
+                                "「Mmm… Zbyt wiele grzechów! Potępienie!」"
                             ]
                         },
                         {
@@ -2147,7 +2147,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Hmm, hmm, hmm! Ty, za dużo grzechów! Osąd!」"
+                                "「Mmm… Zbyt wiele grzechów! Potępienie!」"
                             ]
                         },
                         {
@@ -4945,7 +4945,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Mmm! Ty, za dużo grzechów! Skazanie!」"
+                                "「Mmm… Zbyt wiele grzechów! Potępienie!」"
                             ]
                         },
                         {
@@ -5269,7 +5269,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Mmm! Ty, za dużo grzechów! Potępienie!」"
+                                "「Mmm… Zbyt wiele grzechów! Potępienie!」"
                             ]
                         },
                         {
@@ -6037,7 +6037,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Ten, kto chce być stracony, to królik zwany \\c[2]Mistrzem modlitwy\\c[0]~」"
+                                "「Ten, którego chcę stracić, to królik zwany\n \\c[2]Mistrzem modlitwy\\c[0]~」"
                             ]
                         },
                         {
@@ -6815,7 +6815,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Mmm, mmm! Ty, za dużo grzechów! Potępienie!"
+                                "「Mmm… Zbyt wiele grzechów! Potępienie!」"
                             ]
                         },
                         {
@@ -7088,7 +7088,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「No wiesz, ja… z racji mojej pozycji jestem celem\nwielu ataków… A poza tym, nie jestem zbyt silna, więc\nbardzo się boję.」"
+                                "「No wiesz, ja… z racji mojej pozycji jestem celem\n wielu ataków… A poza tym, nie jestem zbyt silna, więc\n bardzo się boję.」"
                             ]
                         },
                         {
@@ -7105,7 +7105,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Więc chciałabym, żebyś zabrał mnie do tego Świętego\nLasu, o którym wspominałeś♪」"
+                                "「Więc chciałabym, żebyś zabrał mnie do tego Świętego\n Lasu, o którym wspominałeś♪」"
                             ]
                         },
                         {
@@ -7287,7 +7287,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「…Ufufu~ Żartuję, żartuję! Jeśli będziesz miał ochotę,\nodezwij się jeszcze, dobrze?」"
+                                "「…Ufufu~ Żartuję, żartuję! Jeśli będziesz miał ochotę,\n odezwij się jeszcze, dobrze?」"
                             ]
                         },
                         {
@@ -9741,7 +9741,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Zwykłe Dusze mnie nie interesują… Tylko te\nnajbardziej plugawe stają się najwspanialszym owocem.」"
+                                "「Zwykłe Dusze mnie nie interesują… Tylko te\n najbardziej plugawe stają się najwspanialszym owocem.」"
                             ]
                         },
                         {
@@ -9765,7 +9765,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Ja tylko cierpliwie czekam na żniwa. To nie tak, że się\nobijam.」"
+                                "「Ja tylko cierpliwie czekam na żniwa. To nie tak, że się\n obijam.」"
                             ]
                         },
                         {
@@ -9854,7 +9854,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Hihihi… Za wysoka cena? Plugawa dusza jest cenna.」"
+                                "「He he he… Za drogo, mówisz? Plugawa dusza jest\n cenna.」"
                             ]
                         },
                         {
@@ -9918,7 +9918,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "「Niemożliwe…!? Ja, Wielmożny Hein, najsilniejszy w\nMrocznym Trybunale… Aaa!」"
+                                "「Niemożliwe…!? Ja, Wielmożny Hein, najsilniejszy w\n Mrocznym Trybunale… Aaa!」"
                             ]
                         },
                         {
@@ -10358,7 +10358,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Hihihihi… za drogo, mówisz? Plugawa dusza jest\n cenna.」"
+                                "「He he he… Za drogo, mówisz? Plugawa dusza jest\n cenna.」"
                             ]
                         },
                         {

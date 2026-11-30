@@ -652,7 +652,7 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "「Ty nawet Mary Sue… z pewnością…」"
+                                "「Więc… jeśli to ty… nawet Mary Sue…\n jestem pewien…」"
                             ]
                         },
                         {
@@ -1075,7 +1075,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「\\C[2]Jeśli mnie zabijesz, już nigdy nie podniesiesz swojego\n poziomu\\C[0]. Ale i tak chcesz to zrobić?」"
+                                "「\\C[2]Jeśli mnie zabijesz, już nigdy nie podniesiesz swojego\n poziomu\\C[0].\n Naprawdę chcesz to zrobić?」"
                             ]
                         },
                         {
@@ -1205,7 +1205,7 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "「Ty byś nawet Mary Sue… z pewnością…」"
+                                "「Więc… jeśli to ty… nawet Mary Sue…\n jestem pewien…」"
                             ]
                         },
                         {
@@ -1652,7 +1652,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「\\C[2]Jeśli mnie zabijesz, już nigdy nie podniesiesz\n poziomu\\C[0], ale i tak to zrobisz?」"
+                                "「\\C[2]Jeśli mnie zabijesz, już nigdy nie podniesiesz swojego\n poziomu\\C[0].\n Naprawdę chcesz to zrobić?」"
                             ]
                         },
                         {
@@ -1782,7 +1782,7 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "「Ty byś nawet Mary Sue… na pewno…」"
+                                "「Więc… jeśli to ty… nawet Mary Sue…\n jestem pewien…」"
                             ]
                         },
                         {
@@ -2402,7 +2402,7 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "Ty nawet Mary Sue… na pewno…"
+                                "「Więc… jeśli to ty… nawet Mary Sue…\n jestem pewien…」"
                             ]
                         },
                         {
@@ -3086,7 +3086,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "「Ugh…… mam dość… Chcę do domu…… mamo……」"
+                                "「Ugh… mam dość… Chcę do domu… Mamo…」"
                             ]
                         },
                         {
@@ -3485,7 +3485,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "「Guu… mam dość… Chcę do domu… Mamo…」"
+                                "「Ugh… mam dość… Chcę do domu… Mamo…」"
                             ]
                         },
                         {
@@ -4017,7 +4017,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Co, nieumarły? Śmierdzisz, spadaj.」"
+                                "「Co, nieumarły? Śmierdzisz. Spadaj stąd.」"
                             ]
                         },
                         {
@@ -4124,7 +4124,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Co, nieumarły? Śmierdzisz, spadaj stąd."
+                                "「Co, nieumarły? Śmierdzisz. Spadaj stąd.」"
                             ]
                         },
                         {
@@ -4357,7 +4357,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Co, nieumarły? Śmierdzisz, spadaj stąd.」"
+                                "「Co, nieumarły? Śmierdzisz. Spadaj stąd.」"
                             ]
                         },
                         {
@@ -9843,7 +9843,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Więc zrobiłam dla ciebie łódkę. Dzięki niej możesz\n przeprawić się na drugą stronę rzeki」"
+                                "「Więc zrobiłam dla ciebie łódkę. Dzięki niej możesz\n przeprawić się na drugi brzeg rzeki.」"
                             ]
                         },
                         {
@@ -10124,7 +10124,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Więc zrobiłam dla ciebie łódeczkę. Dzięki niej możesz\n przeprawić się na drugi brzeg rzeki.」"
+                                "「Więc zrobiłam dla ciebie łódkę. Dzięki niej możesz\n przeprawić się na drugi brzeg rzeki.」"
                             ]
                         },
                         {
@@ -15893,7 +15893,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Hej, \\n[1]! Przyszedłeś się ze mną spotkać?」"
+                                "「Hejka, \\n[1]! Przyszedłeś się ze mną spotkać?」"
                             ]
                         },
                         {
