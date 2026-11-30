@@ -18809,7 +18809,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Trwała długa, długa walka. Aż w końcu dobra czarownica\n\\c[2]Glinda\\c[0] przyniosła propozycję pokoju."
+                                "「Trwała długa, długa walka. Aż w końcu dobra czarownica\n \\c[2]Glinda\\c[0] przyniosła propozycję pokoju.」"
                             ]
                         },
                         {
@@ -18826,7 +18826,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "To zabawne, że po kilku stuleciach sam stałam się\nczarownicą i trafiłam tutaj."
+                                "「To zabawne, że po kilku stuleciach sam stałam się\n czarownicą i trafiłam tutaj.」"
                             ]
                         },
                         {
@@ -18843,7 +18843,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Jednak wygląda na to, że Mroczny Trybunał wziął na cel\nSabat i ten został zniszczony…"
+                                "「Jednak wygląda na to, że Mroczny Trybunał wziął na cel\n Sabat i ten został zniszczony…」"
                             ]
                         },
                         {

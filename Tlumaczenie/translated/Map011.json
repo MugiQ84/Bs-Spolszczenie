@@ -6052,7 +6052,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Mama i tata odeszli… Elma została sama…"
+                                "「Mama i tata odeszli… Elma została sama…」"
                             ]
                         },
                         {
@@ -6088,7 +6088,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Czy zostaniesz ze mną,\\n[1]…?"
+                                "「Czy zostaniesz ze mną,\\n[1]…?」"
                             ]
                         },
                         {
@@ -6118,7 +6118,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Auu…"
+                                "「Auu…」"
                             ]
                         },
                         {
@@ -7714,7 +7714,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Gha…!? C-Czemu…?!"
+                                "「Gha…!? C-Czemu…?!」"
                             ]
                         },
                         {

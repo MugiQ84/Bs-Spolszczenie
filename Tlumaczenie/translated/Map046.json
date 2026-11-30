@@ -83,7 +83,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Skąd przybywasz? To jest terytorium \\C[2]Demonicznej\nKsiężniczki Roszpunki\\C[0]."
+                                "「Skąd przybywasz? To jest terytorium \\C[2]Demonicznej\n Księżniczki Roszpunki\\C[0].」"
                             ]
                         },
                         {
@@ -107,7 +107,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Roszpunka jest wyjątkowo zirytowana, bo\nniecierpliwie czeka na Behemota w prezencie. Jeśli\nżycie ci miłe, natychmiast odejdź."
+                                "「Roszpunka jest wyjątkowo zirytowana, bo\n niecierpliwie czeka na Behemota w prezencie. Jeśli\n życie ci miłe, natychmiast odejdź.」"
                             ]
                         },
                         {

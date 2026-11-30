@@ -2808,7 +2808,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Wydaje się, że w tej wieży jest demoniczna księżniczka…\nale magicznych bestii ani śladu."
+                                "「Wydaje się, że w tej wieży jest demoniczna księżniczka…\n ale magicznych bestii ani śladu.」"
                             ]
                         },
                         {
@@ -2825,7 +2825,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Może umarła?"
+                                "「Może umarła?」"
                             ]
                         },
                         {
