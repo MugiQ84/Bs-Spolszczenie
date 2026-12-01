@@ -2482,7 +2482,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Wszędzie wygląda to na notatki zwykłej kobiety.\nDziałalność Sabatu ogranicza się podobno do\nRoszyfrowywania starych tekstów i picia herbaty. Z\nroku na rok ubywało wiedźm, aż w końcu pozostały tylko\nGlinda i Wielki Demon."
+                                "Wszędzie wygląda to na notatki zwykłej kobiety.\nDziałalność Sabatu ogranicza się podobno do\nrozszyfrowywania starych tekstów i picia herbaty. Z\nroku na rok ubywało wiedźm, aż w końcu pozostały tylko\nGlinda i Wielki Demon."
                             ]
                         },
                         {
@@ -2516,7 +2516,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Popełniłam błąd. Nie, nie, nie. Jak to się stało? To\nbyła tylko mała ciekawość, a co to jest to coś?"
+                                "Popełniłam błąd. źleźleźleźle. dlaczego? To\nbyła tylko niewielka ciekawość, czemu tak to się potoczyło?"
                             ]
                         },
                         {
@@ -2567,7 +2567,21 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Przepraszamprzepraszamprzepraszamprzepraszam\nprzepraszamprzepraszamprzepraszamprzepraszam\nprzepraszamprzepraszamprzepraszamprzepraszam ratuj,\nDoroto."
+                                "Przepraszamprzepraszamprzepraszamprzepraszam\nprzepraszamprzepraszamprzepraszamprzepraszam\nprzepraszamprzepraszamprzepraszamprzepraszam"
+                            ]
+                        }, 
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                ["", 0, 1, 1]
+                            ]
+                        }, 
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "　　　　　　　　　　　　　　Doroto   ratuj"
                             ]
                         },
                         {
@@ -2594,7 +2608,7 @@
                             "parameters": [
                                 [
                                     "Odejdź",
-                                    "Przywzwij Dorotę"
+                                    "Przyzwij Dorotę"
                                 ],
                                 1
                             ]
@@ -2840,7 +2854,7 @@
                             "code": 401,
                             "indent": 4,
                             "parameters": [
-                                "「Przykro mi, Glinda. Gdybym tylko przyszła\n wczaśniej…」"
+                                "「Przykro mi, Glinda. Gdybym tylko przyszła\n wcześniej…」"
                             ]
                         },
                         {
@@ -3270,7 +3284,21 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Przepraszam, przepraszam, przepraszam, przepraszam.\nPrzepraszam, przepraszam, przepraszam, przepraszam.\nPrzepraszam, przepraszam, przepraszam, przepraszam.\nPomocy, Dorotko!"
+                                "Przepraszam, przepraszam, przepraszam, przepraszam.\nPrzepraszam, przepraszam, przepraszam, przepraszam.\nPrzepraszam, przepraszam, przepraszam, przepraszam."
+                            ]
+                        }, 
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                ["", 0, 1, 1]
+                            ]
+                        }, 
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "　　　　　　　　　　　　　　Doroto   ratuj"
                             ]
                         },
                         {
