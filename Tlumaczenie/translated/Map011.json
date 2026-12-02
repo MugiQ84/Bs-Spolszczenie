@@ -1291,7 +1291,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Jeśli raz zginiesz, wszystkie Dusze zostają na\n miejscu. Możesz wrócić i je odzyskać, ale jeśli nie\n zdążysz i znów zginiesz, nastąpi Utrata Dusz… czyli\n wszystko pójdzie na marne.」"
+                                "「Jeśli raz zginiesz, wszystkie Dusze zostają na\n miejscu. Możesz wrócić i je odzyskać, ale jeśli nie\n zdążysz i znów zginiesz, nastąpi Utrata Dusz… czyli\n pójdą na marne.」"
                             ]
                         },
                         {
@@ -1548,7 +1548,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Gdy raz zginiesz, wszystkie Dusze zostają na miejscu.\n Możesz je odzyskać, wracając tam, ale jeśli ich nie\n podniesiesz i znowu polegniesz, nastąpi Utrata Dusz…\n czyli pójdą na marne.」"
+                                "「Jeśli raz zginiesz, wszystkie Dusze zostają na\n miejscu. Możesz wrócić i je odzyskać, ale jeśli nie\n zdążysz i znów zginiesz, nastąpi Utrata Dusz… czyli\n pójdą na marne.」"
                             ]
                         },
                         {
@@ -1889,7 +1889,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Leaf-chan jest dla nas, wróżek, jak przywódczyni.」"
+                                "「Leaf-chan jest dla nas, wróżek, kimś w rodzaju przywódczyni.」"
                             ]
                         },
                         {
@@ -2146,7 +2146,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Leaf-chan jest przywódczynią nas, wróżek.」"
+                                "「Leaf-chan jest dla nas, wróżek, kimś w rodzaju przywódczyni.」"
                             ]
                         },
                         {
