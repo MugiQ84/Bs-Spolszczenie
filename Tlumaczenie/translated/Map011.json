@@ -1291,7 +1291,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Jeśli raz zginiesz, wszystkie Dusze zostają na\n miejscu. Możesz wrócić i je odzyskać, ale jeśli nie\n zdążysz i znów zginiesz, nastąpi Utrata Dusz… czyli\n wszystko pójdzie na marne.」"
+                                "「Jeśli raz zginiesz, wszystkie Dusze zostają na\n miejscu. Możesz wrócić i je odzyskać, ale jeśli nie\n zdążysz i znów zginiesz, nastąpi Utrata Dusz… czyli\n pójdą na marne.」"
                             ]
                         },
                         {
@@ -1548,7 +1548,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Gdy raz zginiesz, wszystkie Dusze zostają na miejscu.\n Możesz je odzyskać, wracając tam, ale jeśli ich nie\n podniesiesz i znowu polegniesz, nastąpi Utrata Dusz…\n czyli pójdą na marne.」"
+                                "「Jeśli raz zginiesz, wszystkie Dusze zostają na\n miejscu. Możesz wrócić i je odzyskać, ale jeśli nie\n zdążysz i znów zginiesz, nastąpi Utrata Dusz… czyli\n pójdą na marne.」"
                             ]
                         },
                         {
@@ -1889,7 +1889,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Leaf-chan jest dla nas, wróżek, jak przywódczyni.」"
+                                "「Leaf-chan jest dla nas, wróżek, kimś w rodzaju przywódczyni.」"
                             ]
                         },
                         {
@@ -2146,7 +2146,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Leaf-chan jest przywódczynią nas, wróżek.」"
+                                "「Leaf-chan jest dla nas, wróżek, kimś w rodzaju przywódczyni.」"
                             ]
                         },
                         {
@@ -2309,7 +2309,7 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "Z powodu brutalnego gwałtu wróżka zmarła."
+                                "Wróżka straciła życię wskutek brutalnego stosunku."
                             ]
                         },
                         {
@@ -6052,7 +6052,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Mama i tata odeszli… Elma została sama…"
+                                "「Mama i tata odeszli… Elma została sama…」"
                             ]
                         },
                         {
@@ -6088,7 +6088,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Czy zostaniesz ze mną,\\n[1]…?"
+                                "「Czy zostaniesz ze mną,\\n[1]…?」"
                             ]
                         },
                         {
@@ -6118,7 +6118,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Auu…"
+                                "「Auu…」"
                             ]
                         },
                         {
@@ -6591,7 +6591,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Wspaniałe Zapałki♪ Zapałki dla Ciebie♪ \n ……hihi, Elma ułożyła piosenkę o Zapałkach…」"
+                                "「Wspaniałe Zapałki♪ Dla ciebie Zapałki♪ \n ……hihi, Elma ułożyła piosenkę o Zapałkach…」"
                             ]
                         },
                         {
@@ -7714,7 +7714,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Gha…!? C-Czemu…?!"
+                                "「Gha…!? C-Czemu…?!」"
                             ]
                         },
                         {

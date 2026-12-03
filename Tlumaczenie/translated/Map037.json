@@ -6040,7 +6040,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Och… Dziękuję za przybycie."
+                                "「Och… Dziękuję za przybycie.」"
                             ]
                         },
                         {
@@ -6057,7 +6057,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Twoje imię… Hmm, więc to \\n[1]. Zapamiętałam."
+                                "「Twoje imię… Hmm, więc to \\n[1]. Zapamiętałam.」"
                             ]
                         },
                         {
@@ -6074,7 +6074,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Jestem Goose. Skromna wędrowna kupczyni. Złapali mnie\nparszywi bracia-świnie i oto, gdzie jestem."
+                                "「Jestem Goose. Skromna wędrowna kupczyni. Złapali mnie\n parszywi bracia-świnie i oto, gdzie jestem.」"
                             ]
                         },
                         {
@@ -6091,7 +6091,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "W przeciwnym razie zostanę sprzedana \\c[2]Demonicznej\nKsiężniczce Roszpunce\\c[0] i będzie po mnie, więc chcę się\nstąd jakoś wydostać."
+                                "「W przeciwnym razie zostanę sprzedana \\c[2]Demonicznej\n Księżniczce Roszpunce\\c[0] i będzie po mnie, więc chcę się\n stąd jakoś wydostać.」"
                             ]
                         },
                         {
@@ -6583,7 +6583,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「\\n[1]-san, jak postępy? \\! Nie znalazłeś jeszcze klucza?」"
+                                "「\\n[1]-san, jak postępy? \\! Czy udało się znaleźć klucz?」"
                             ]
                         },
                         {

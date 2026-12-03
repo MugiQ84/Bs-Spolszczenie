@@ -441,7 +441,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Nie ma jej…? Nie, wyraźnie czuję tę obecność. Plugawa\n dusza…」"
+                                "「Nie ma jej…? Nie, wyraźnie czuję tę obecność.\n Plugawa dusza…」"
                             ]
                         },
                         {
@@ -691,7 +691,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Wreszcie… ujawniłeś to…! Jakże długo czekałem na ten\n dzień…!」"
+                                "「Wreszcie… ujawniłeś to…! Jakże długo czekałam na ten\n dzień…!」"
                             ]
                         },
                         {
@@ -757,7 +757,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「To ja wywołałem tę mgłę, która zmienia ludzi w\n potwory. To ja stworzyłem Święty Las. I to ja zabiłem\n twoją ukochaną, Alicję.」"
+                                "「To ja wywołałam tę mgłę, która zmienia ludzi w\n potwory. To ja stworzyłam Święty Las. I to ja zabiłam\n twoją ukochaną, Alicję.」"
                             ]
                         },
                         {
@@ -817,7 +817,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Ludzie codziennie się do mnie modlili. Ja, bóg, po\n prostu się znudziłem.」"
+                                "「Słuchanie ich modlitw dzień w dzień…\n Bóg się tym zmęczył.」"
                             ]
                         },
                         {
@@ -875,7 +875,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Ale wtedy przeczytałem bajki pewnego pisarza i byłem\n niesamowicie poruszony!」"
+                                "「Ale wtedy przeczytałam bajki pewnego pisarza i byłam\n niesamowicie poruszona!」"
                             ]
                         },
                         {
@@ -924,7 +924,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Tym pisarzem był Grimm… albo Lewis Carroll, Andersen.」"
+                                "「Tym pisarzem jest Grimm… albo Lewis Carroll? A może Andersen?」"
                             ]
                         },
                         {
@@ -941,7 +941,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「To jest twoje prawdziwe imię, \\n[1].」"
+                                "「Twoje prawdziwe imię, \\n[1].」"
                             ]
                         },
                         {
@@ -990,7 +990,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Byłem twoim wielkim fanem! Mimo że jesteś człowiekiem,\n tworzyłeś niesamowicie interesujące historie! I wtedy,\n czytając twoje opowieści, wpadłem na pomysł!」"
+                                "「Byłam twoją wielką fanką! Mimo że jesteś człowiekiem,\n tworzyłeś niesamowicie interesujące historie! I wtedy,\n czytając twoje opowieści, wpadłam na pomysł!」"
                             ]
                         },
                         {
@@ -1007,7 +1007,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Pomyślałem: jakby to było wspaniale, gdybym przemienił\n ten nudny świat w świat twoich bajek!」"
+                                "「Pomyślałam: jakby to było wspaniale, gdybym przemieniła\n ten nudny świat w świat twoich bajek!」"
                             ]
                         },
                         {
@@ -1024,7 +1024,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Potem było już łatwo. Wystarczyło, że zmieniłem bajki\n na takie, jakie mi się podobają, i wplotłem je w\n rzeczywistość. W końcu bóg może wszystko~」"
+                                "「Potem było już łatwo. Wystarczyło, że zmieniłam opowieści\n według własnego uznania, i wplotłam je w\n rzeczywistość. W końcu bóg może wszystko~」"
                             ]
                         },
                         {
@@ -1073,7 +1073,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Przepraszam, że zmieniłem to bez pozwolenia. Po prostu\n uznałem, że tak będzie ciekawiej.」"
+                                "「Sorka, że zmieniłam je bez pozwolenia. Po prostu\n uznałam, że tak będzie ciekawiej.」"
                             ]
                         },
                         {
@@ -1090,7 +1090,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Ponieważ tak bardzo się opierałeś, wymazałem twoją\n pamięć i ciało, ale w zamian uczyniłem cię głównym\n bohaterem tej opowieści!」"
+                                "「Za bardzo się opierałeś, więc wymazałam twoją\n pamięć i ciało uczyniając cię głównym\n bohaterem tej opowieści!」"
                             ]
                         },
                         {
@@ -1107,7 +1107,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Czy historia, którą stworzyłem, nie była zabawna?」"
+                                "「Czy historia, którą stworzyłam, nie była zabawna?」"
                             ]
                         },
                         {
@@ -1334,7 +1334,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「*Hihihi*… Historia jeszcze się nie skończyła…」"
+                                "「Hihi……\n Historia jeszcze się nie skończyła…」"
                             ]
                         },
                         {
@@ -1368,7 +1368,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Zabójstwa, gwałty, oszustwa, zdrady… Uwielbiam\n historie, które kończą się bez ratunku…♡」"
+                                "「Zabójstwa, gwałty, oszustwa, zdrady…\n Beznadziejny koniec, idealnie pasujący do tej opowieści.\n Uwielbiam to…♡」"
                             ]
                         },
                         {
@@ -1417,7 +1417,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Wszystko, co do tej pory zbudowałeś… Zniszczę to!」"
+                                "「Wszystko, co do tej pory zbudowałeś… Zniszczę wszystko!」"
                             ]
                         },
                         {
@@ -2011,7 +2011,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "「Ah… Znowu będzie nudno…」"
+                                "「Ah… Znowu nudy…」"
                             ]
                         },
                         {
@@ -2088,7 +2088,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Kihihi! Pudło!」"
+                                "「Kihihi! Pudło～～!」"
                             ]
                         },
                         {

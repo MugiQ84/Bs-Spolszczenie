@@ -629,7 +629,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Przecież mamy drogowskaz… Zawsze możemy wrócić do\ndomu! Choć mamy i taty już nie spotkamy…"
+                                "「Przecież mamy drogowskaz… Zawsze możemy wrócić do\n domu! Choć mamy i taty już nie spotkamy…」"
                             ]
                         },
                         {
@@ -1272,7 +1272,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Hej, hej, braciszku. Masz cukierki?"
+                                "「Hej, hej, braciszku. Masz cukierki?」"
                             ]
                         },
                         {
@@ -1289,7 +1289,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Jeśli masz, to daj nam je!"
+                                "「Jeśli masz, to daj nam je!」"
                             ]
                         },
                         {
@@ -1344,7 +1344,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "Łał, dziękuję, braciszku!"
+                                "「Łał, dziękuję, braciszku!」"
                             ]
                         },
                         {
@@ -1393,7 +1393,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "Patrz, Małgosiu! Pyszne słodycze! Ten braciszek nam je\ndał! Musimy mu podziękować!"
+                                "「Patrz, Małgosiu! Pyszne słodycze! Ten braciszek nam je\n dał! Musimy mu podziękować!」"
                             ]
                         },
                         {
@@ -1410,7 +1410,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "Braciszku, cicho."
+                                "「Braciszku, cicho.」"
                             ]
                         },
                         {
@@ -1468,7 +1468,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "P-przepraszam, braciszku… Podziękuję też za\nMałgosię… Naprawdę dziękuję…"
+                                "「P-przepraszam, braciszku… Podziękuję też za\n Małgosię… Naprawdę dziękuję…」"
                             ]
                         },
                         {
@@ -1538,7 +1538,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "Łał, dziękuję…ale nie masz cukierków, braciszku…?\nNie bądź niemiły…!"
+                                "「Łał, dziękuję…ale nie masz cukierków, braciszku…?\n Nie bądź niemiły…!」"
                             ]
                         },
                         {
@@ -2124,7 +2124,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Nie masz ich, prawda…? Przepraszam, jestem\nsamolubny… prawda…?"
+                                "「Nie masz ich, prawda…? Przepraszam, jestem\n samolubny… prawda…?」"
                             ]
                         },
                         {
@@ -3442,7 +3442,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\n[1], Braciszek! Ehehe, tak się cieszę, że znów cię\nwidzę!"
+                                "「\\n[1], Braciszek! Ehehe, tak się cieszę, że znów cię\n widzę!」"
                             ]
                         },
                         {
@@ -10415,7 +10415,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Hmm…? Znowu klient. Jestem zajęta, więc przejdź do\nrzeczy."
+                                "「Hmm…? Znowu klient. Jestem zajęta, więc przejdź do\n rzeczy.」"
                             ]
                         },
                         {
@@ -10442,7 +10442,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Hmm…? Kim jesteś? Co z tymi bachorami na dole?"
+                                "「Hmm…? Kim jesteś? Co z tymi bachorami na dole?」"
                             ]
                         },
                         {
@@ -10478,7 +10478,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "Aha, umarli. No cóż, zamienili się w demony. To\nzupełnie obcy, więc nic do nich nie czuję."
+                                "「Aha, umarli. No cóż, zamienili się w demony. To\n zupełnie obcy, więc nic do nich nie czuję.」"
                             ]
                         },
                         {
@@ -10508,7 +10508,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "…Ah, zabiłeś ich. Nie przejmuj się nimi, to obcy."
+                                "「…Ah, zabiłeś ich. Nie przejmuj się nimi, to obcy.」"
                             ]
                         },
                         {
@@ -10535,7 +10535,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Byli po prostu zbyt żałośni, więc pozwoliłam im się\npobawić aż do końca. …Tak, to wszystko."
+                                "「Byli po prostu zbyt żałośni, więc pozwoliłam im się\n pobawić aż do końca. …Tak, to wszystko.」"
                             ]
                         },
                         {
@@ -10664,7 +10664,7 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "Dorota wskazał na książkę upuszczoną przez\nwcześniejszą magiczną bestię."
+                                "Dorota wskazała na książkę upuszczoną przez\nwcześniejszą magiczną bestię."
                             ]
                         },
                         {
@@ -12080,7 +12080,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Hej, głupi uczniu, zamiast tak stać, może byś\n posprzątał?」"
+                                "「Hej, głupi uczniu! Jeśli masz czas się gapić, może\n pójdziesz coś posprzątać?」"
                             ]
                         },
                         {
@@ -12674,7 +12674,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Hej, głupi uczniu! Jak masz czas stać, to może byś\nposprzątał?"
+                                "「Hej, głupi uczniu! Jeśli masz czas się gapić, może\n pójdziesz coś posprzątać?」"
                             ]
                         },
                         {
@@ -12712,7 +12712,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Wygląda na to, że to koniec… Dobra robota."
+                                "「Wygląda na to, że to koniec… Dobra robota.」"
                             ]
                         },
                         {
@@ -12778,7 +12778,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "…Nazwałam to treningiem, ale tak naprawdę zleciłam ci\nzabójstwo."
+                                "「…Nazwałam to treningiem, ale tak naprawdę zleciłam ci\n zabójstwo.」"
                             ]
                         },
                         {
@@ -12805,7 +12805,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Przepraszam, że zwaliłam na ciebie swoją\nodpowiedzialność…"
+                                "「Przepraszam, że zwaliłam na ciebie swoją\n odpowiedzialność…」"
                             ]
                         },
                         {
@@ -12831,7 +12831,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Ha… Zrobiło się niezręcznie. W każdym razie, muszę ci\ndać nagrodę."
+                                "「Ha… Zrobiło się niezręcznie. W każdym razie, muszę ci\n dać nagrodę.」"
                             ]
                         },
                         {
@@ -12920,7 +12920,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Fuu…"
+                                "「Fuu…」"
                             ]
                         },
                         {
@@ -12937,7 +12937,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Co… Twoja twarz jest cała czerwona? C-Co ty\nwygadujesz, głupi uczniu!"
+                                "「Co… Twoja twarz jest cała czerwona? C-Co ty\n wygadujesz, głupi uczniu!」"
                             ]
                         },
                         {
@@ -12954,7 +12954,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "W-W każdym razie, to koniec treningu. Masz\nwystarczający talent jako mój uczeń."
+                                "「W-W każdym razie, to koniec treningu. Masz\n wystarczający talent jako mój uczeń.」"
                             ]
                         },
                         {
@@ -12971,7 +12971,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Specjalnie możesz mnie przywołać w każdej chwili. To\nmagia przywołania rezonansowego. Każdy utalentowany\nmoże go użyć."
+                                "「Specjalnie możesz mnie przywołać w każdej chwili. To\n magia przywołania rezonansowego. Każdy utalentowany\n może go użyć.」"
                             ]
                         },
                         {
@@ -12995,7 +12995,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "…Nie zrozum mnie źle. Chcę tylko dopilnować, żebyś nie\nprzyniósł wstydu jako mój uczeń. To nie tak, że się o\nciebie martwię."
+                                "「…Nie zrozum mnie źle. Chcę tylko dopilnować, żebyś nie\n przyniósł wstydu jako mój uczeń. To nie tak, że się o\n ciebie martwię.」"
                             ]
                         },
                         {
@@ -13012,7 +13012,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "To ja pójdę przodem do Świętego Lasu. Tam łatwiej\nbędzie ci się ze mną spotkać."
+                                "「To ja pójdę przodem do Świętego Lasu. Tam łatwiej\n będzie ci się ze mną spotkać.」"
                             ]
                         },
                         {
@@ -13061,7 +13061,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Masz Dusze, prawda?"
+                                "「Masz Dusze, prawda?」"
                             ]
                         },
                         {
@@ -14605,7 +14605,7 @@
                             "code": 401,
                             "indent": 4,
                             "parameters": [
-                                "Przestań, ty…\n Hihi, hihihi…… To krępujące.」"
+                                "「Przestań, ty…\n Hihi, hihihi…… To krępujące.」"
                             ]
                         },
                         {
@@ -17382,7 +17382,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Hihi… Kocham cię, \\n[1],\n mój silny i dzielny braciszek! ♪」"
+                                "「Hihihi. \\n[1], Mój silny i dzielny,\n ukochany braciszku♪」"
                             ]
                         },
                         {
@@ -19397,7 +19397,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Hehe… Silny i krzepki.\n mój kochany brat \\n[1]♪」"
+                                "「Hihihi. \\n[1], Mój silny i dzielny,\n ukochany braciszku♪」"
                             ]
                         },
                         {

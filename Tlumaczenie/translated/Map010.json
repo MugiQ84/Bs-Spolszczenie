@@ -2072,7 +2072,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Wygląda na to, że brama zamku Zaginionego Imperium\nzostała otwarta. Czy to może twoja sprawka?"
+                                "「Wygląda na to, że brama zamku Zaginionego Imperium\n została otwarta. Czy to może twoja sprawka?」"
                             ]
                         },
                         {
@@ -2096,7 +2096,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Jeśli chcesz zabić Demoniczną Księżniczkę Kopciuszka,\nteraz jest jedyna okazja. Cóż, powodzenia."
+                                "「Jeśli chcesz zabić Demoniczną Księżniczkę Kopciuszka,\n teraz jest jedyna okazja. Cóż, powodzenia.」"
                             ]
                         },
                         {
@@ -2129,7 +2129,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "………E? Mówisz, że już zabiłeś Kopciuszka?"
+                                "「………E? Mówisz, że już zabiłeś Kopciuszka?」"
                             ]
                         },
                         {
@@ -2153,7 +2153,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Aha ha, nie kłam. Mgła jeszcze nie opadła, prawda?"
+                                "「Aha ha, nie kłam. Mgła jeszcze nie opadła, prawda?」"
                             ]
                         },
                         {
@@ -2248,7 +2248,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "……Poważnie?"
+                                "「……Poważnie?」"
                             ]
                         },
                         {
@@ -2272,7 +2272,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\C[2]Jeśli mnie zabijesz, już nigdy nie awansujesz na wyższy\npoziom\\C[0], ale czy i tak to zrobisz?"
+                                "「\\C[2]Jeśli mnie zabijesz, już nigdy nie awansujesz na wyższy\n poziom\\C[0], ale czy i tak to zrobisz?」"
                             ]
                         },
                         {
@@ -2315,7 +2315,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "……To przykre. Naprawdę."
+                                "「……To przykre. Naprawdę.」"
                             ]
                         },
                         {
@@ -2378,7 +2378,7 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "Guh… To nie może być… Aż tyle Dusz zgromadziłeś…?"
+                                "「Guh… To nie może być… Aż tyle Dusz zgromadziłeś…?」"
                             ]
                         },
                         {
@@ -2560,7 +2560,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "Tak, tak. Pokój jest najważniejszy we wszystkim."
+                                "「Tak, tak. Pokój jest najważniejszy we wszystkim.」"
                             ]
                         },
                         {
@@ -2607,7 +2607,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Mam nadzieję, że masz opiekę Dusz."
+                                "「Mam nadzieję, że masz opiekę Dusz.」"
                             ]
                         },
                         {
@@ -4182,7 +4182,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "Ahaha! Czemu się tak unosisz?"
+                                "「Ahaha! Czemu się tak unosisz?」"
                             ]
                         },
                         {
@@ -4974,7 +4974,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Podobno, jeśli dostaniesz zaproszenie na bal w zamku\n Zaginionego Imperium, każde marzenie może się spełnić.」"
+                                "「Mówią, że jeśli dostaniesz zaproszenie na bal w Zamku\n Zaginionego Imperium, spełni się każde twoje marzenie.」"
                             ]
                         },
                         {
@@ -5726,7 +5726,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Hmm? Gdzie poszła Leaf-chan?」"
+                                "「Hm? Gdzie poszła Leaf-chan?」"
                             ]
                         },
                         {
@@ -5959,7 +5959,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Zdaje się, że Leaf-chan cię lubi, ale…」"
+                                "「Leaf-chan chyba cię lubi, choć nie wiem dlaczego…」"
                             ]
                         },
                         {
@@ -5983,7 +5983,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Co ona widzi w takim śmierdzącym nieumarłym? Ej,\n mógłbyś się nie zbliżać?」"
+                                "「Co ona widzi w takim śmierdzącym trupie? Hej, nie\n zbliżaj się do mnie.」"
                             ]
                         },
                         {
@@ -6216,7 +6216,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Leaf-chan wydaje się być tobą zainteresowana, ale…」"
+                                "「Leaf-chan chyba cię lubi, choć nie wiem dlaczego…」"
                             ]
                         },
                         {
@@ -6240,7 +6240,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Co ona niby widzi w takim śmierdzącym trupie? Hej, nie\n zbliżaj się, dobrze?」"
+                                "「Co ona widzi w takim śmierdzącym trupie? Hej, nie\n zbliżaj się do mnie.」"
                             ]
                         },
                         {
@@ -9819,7 +9819,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Hehe. Widzę, że ostatnio dajesz z siebie wszystko」"
+                                "「Hihihi. Widzę, że ostatnio ciężko pracujesz.」"
                             ]
                         },
                         {
@@ -10100,7 +10100,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Chichocze. Wygląda na to, że ostatnio się starasz.」"
+                                "「Hihihi. Widzę, że ostatnio ciężko pracujesz.」"
                             ]
                         },
                         {
@@ -10148,7 +10148,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「To bezpieczna rzeka, przepływaj bez obaw.\n Chichocze…」"
+                                "「To bezpieczna rzeka, przepływaj bez obaw.\n Hihihi…」"
                             ]
                         },
                         {
@@ -10722,7 +10722,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Mówisz, że za rzeką jest potwór? Hihihi. To dopiero\nkłopot, co?"
+                                "「Mówisz, że za rzeką jest potwór? Hihihi. To dopiero\n kłopot, co?」"
                             ]
                         },
                         {
@@ -10746,7 +10746,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…E? Pokonałeś go? Żartujesz…"
+                                "「…E? Pokonałeś go? Żartujesz…」"
                             ]
                         },
                         {
@@ -10885,7 +10885,7 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "Z powodu brutalnego stosunku, wróżka wróżka straciła\nżycie."
+                                "Wróżka straciła życię wskutek brutalnego stosunku."
                             ]
                         },
                         {
@@ -12332,7 +12332,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Hmm… Ludzie stający się demonicznymi bestiami…\nWciąż nie mogę w to uwierzyć."
+                                "「Hmm… Ludzie stający się demonicznymi bestiami…\n Wciąż nie mogę w to uwierzyć.」"
                             ]
                         },
                         {
@@ -12947,7 +12947,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Jestem Elizabeth. Zabłądziłam i trafiłam w to\n miejsce.」"
+                                "「Jestem Elżbieta. Zabłądziłam i trafiłam w to\n miejsce.」"
                             ]
                         },
                         {
@@ -14144,7 +14144,7 @@
                             "code": 401,
                             "indent": 4,
                             "parameters": [
-                                "「Nie, to niemożliwe… To na pewno tylko ktoś bardzo\n podobny…」"
+                                "「Nie, to niemożliwe… To musi być tylko ktoś podobny…」"
                             ]
                         },
                         {
@@ -14525,7 +14525,7 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "Uwięziłeś Elizabeth w piwnicy."
+                                "Uwięziłeś Elżbietę w piwnicy."
                             ]
                         },
                         {
@@ -14601,7 +14601,7 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "Uwięziłeś Elizabeth w piwnicy."
+                                "Uwięziłeś Elżbietę w piwnicy."
                             ]
                         },
                         {
@@ -14792,7 +14792,7 @@
                             "code": 401,
                             "indent": 4,
                             "parameters": [
-                                "「……To dziecko, czyżby……?」"
+                                "「……Tamta dziewczyna, czyżby……?」"
                             ]
                         },
                         {
@@ -15579,7 +15579,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Dzięki tobie cztery Demoniczne Księżniczki zostały\npokonane. Idę… Zaginione Imperium jest już blisko."
+                                "「Dzięki tobie cztery Demoniczne Księżniczki zostały\n pokonane. Idę… Zaginione Imperium jest już blisko.」"
                             ]
                         },
                         {
@@ -15650,7 +15650,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "Uaa… Matko…"
+                                "「Uaa… Matko…」"
                             ]
                         },
                         {
@@ -17285,7 +17285,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Ah, Mistrzu! Tutaj jesteś!"
+                                "「Ah, Mistrzu! Tutaj jesteś!」"
                             ]
                         },
                         {
@@ -17302,7 +17302,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "To miejsce jest takie tajemnicze… Kiedy tak się\nwałęsałam, nagle się tu znalazłam."
+                                "「To miejsce jest takie tajemnicze… Kiedy tak się\n wałęsałam, nagle się tu znalazłam.」"
                             ]
                         },
                         {
@@ -17319,7 +17319,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Jakby to naprawdę był świat z bajki…"
+                                "「Jakby to naprawdę był świat z bajki…」"
                             ]
                         },
                         {
@@ -17359,7 +17359,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Witaj w domu, Mistrzu!"
+                                "「Witaj w domu, Mistrzu!」"
                             ]
                         },
                         {
@@ -17416,7 +17416,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Czy coś ci się nagromadziło…? Jeśli tylko powiesz,\nzawsze mogę się tym zająć…?♡"
+                                "「Czy coś ci się nagromadziło…? Jeśli tylko powiesz,\n zawsze mogę się tym zająć…?♡」"
                             ]
                         },
                         {
@@ -19069,7 +19069,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……Hau!"
+                                "「……Hau!」"
                             ]
                         },
                         {
@@ -19116,7 +19116,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Hau, hau…"
+                                "「Hau, hau…」"
                             ]
                         },
                         {
@@ -19165,7 +19165,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Muu… A przecież tylko ja mogę głaskać Poro…"
+                                "「Muu… A przecież tylko ja mogę głaskać Poro…」"
                             ]
                         },
                         {
@@ -19236,7 +19236,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Hauuuu…!"
+                                "「Hauuuu…!」"
                             ]
                         },
                         {
@@ -19285,7 +19285,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Pozwól mi też go pomiziać!"
+                                "「Pozwól mi też go pomiziać!」"
                             ]
                         },
                         {
@@ -19302,7 +19302,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Hauuuu…!?"
+                                "「Hauuuu…!?」"
                             ]
                         },
                         {
@@ -19373,7 +19373,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Hau… Hauu…♡"
+                                "「Hau… Hauu…♡」"
                             ]
                         },
                         {
@@ -19422,7 +19422,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "O, wygląda na zadowolonego, co? To dobrze."
+                                "「O, wygląda na zadowolonego, co? To dobrze.」"
                             ]
                         },
                         {

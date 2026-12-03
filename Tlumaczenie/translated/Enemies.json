@@ -8989,7 +8989,7 @@
             }
         ],
         "gold": 0,
-        "name": "Przeklęty Brat Henzel",
+        "name": "Przeklęty Brat Jaś",
         "note": "",
         "params": [
             3500,
@@ -12344,7 +12344,7 @@
             }
         ],
         "gold": 78000,
-        "name": "Powóz Czarodziejki",
+        "name": "Powóz z dyni",
         "note": "",
         "params": [
             60000,
@@ -13393,7 +13393,7 @@
             }
         ],
         "gold": 3000,
-        "name": "Rycerz Żółw Adaman",
+        "name": "Żółwi Rycerz Adaman",
         "note": "",
         "params": [
             9999,
@@ -16067,7 +16067,7 @@
             }
         ],
         "gold": 10000,
-        "name": "Liif",
+        "name": "Leaf",
         "note": "",
         "params": [
             35000,
@@ -17745,7 +17745,7 @@
             }
         ],
         "gold": 50000,
-        "name": "Rycerz-Żółw Adamant",
+        "name": "Żółwi Rycerz Adaman",
         "note": "終点",
         "params": [
             14500,
@@ -18598,7 +18598,7 @@
             }
         ],
         "gold": 75000,
-        "name": "Mroczny Arbiter Hein",
+        "name": "Czarny Arbiter Hein",
         "note": "",
         "params": [
             30000,
@@ -18730,7 +18730,7 @@
             }
         ],
         "gold": 75000,
-        "name": "Czarna Egzekutorka Miranda",
+        "name": "Czarny Kat Miranda",
         "note": "仲間になる",
         "params": [
             30000,
@@ -18911,7 +18911,7 @@
             }
         ],
         "gold": 65000,
-        "name": "Mentor Ezwald",
+        "name": "Czarny Kapelan Ezwald",
         "note": "聖森",
         "params": [
             36000,
@@ -19295,7 +19295,7 @@
             }
         ],
         "gold": 10000,
-        "name": "Ochroniarz Świętej Dziewicy – Ox",
+        "name": "Ochroniarz Świętej Dziewicy Ox",
         "note": "骸骨迷宮",
         "params": [
             12000,
@@ -19433,7 +19433,7 @@
             }
         ],
         "gold": 10000,
-        "name": "Ochroniarz Świętej Dziewicy – Belial",
+        "name": "Ochroniarz Świętej Dziewicy Belior",
         "note": "骸骨迷宮",
         "params": [
             10000,
@@ -19738,7 +19738,7 @@
             }
         ],
         "gold": 0,
-        "name": "Ochroniarz Świętej Dziewicy – Ox",
+        "name": "Ochroniarz Świętej Dziewicy Ox",
         "note": "聖森",
         "params": [
             12000,
@@ -19869,7 +19869,7 @@
             }
         ],
         "gold": 0,
-        "name": "Ochroniarz Świętej Dziewicy – Belial",
+        "name": "Ochroniarz Świętej Dziewicy Belior",
         "note": "聖森",
         "params": [
             10000,
@@ -22848,7 +22848,7 @@
             }
         ],
         "gold": 60000,
-        "name": "Kopciuszek",
+        "name": "Kopciuszek w popiele",
         "note": "",
         "params": [
             23000,
@@ -27682,7 +27682,7 @@
             }
         ],
         "gold": 0,
-        "name": "Przeklęty brat Henzel",
+        "name": "Przeklęty Brat Jaś",
         "note": "試練",
         "params": [
             3500,
@@ -27770,7 +27770,7 @@
             }
         ],
         "gold": 6000,
-        "name": "Przeklęta siostra Greta",
+        "name": "Przeklęta Siostra Małgosia",
         "note": "試練",
         "params": [
             3500,
@@ -27863,7 +27863,7 @@
             }
         ],
         "gold": 7500,
-        "name": "Głodna hiena",
+        "name": "Głodna Hiena",
         "note": "",
         "params": [
             5300,
@@ -28080,7 +28080,7 @@
             }
         ],
         "gold": 12000,
-        "name": "Smok Helkaizer",
+        "name": "Smok Helkaiser",
         "note": "2回目",
         "params": [
             10000,
@@ -28390,7 +28390,7 @@
             }
         ],
         "gold": 22000,
-        "name": "Rycerz w zbroi",
+        "name": "Rycerz w Zbroi",
         "note": "",
         "params": [
             19000,
@@ -28602,7 +28602,7 @@
             }
         ],
         "gold": 24000,
-        "name": "Patrasz pożeracz ofiar",
+        "name": "Patrasz Pożeracz Ofiar",
         "note": "",
         "params": [
             20000,
@@ -28759,7 +28759,7 @@
             }
         ],
         "gold": 32000,
-        "name": "Śpiewająca kość",
+        "name": "Śpiewająca Kość",
         "note": "",
         "params": [
             18800,
@@ -28907,7 +28907,7 @@
             }
         ],
         "gold": 29000,
-        "name": "Zgniły smok Helkaizer",
+        "name": "Zgniły Smok Helkaiser",
         "note": "",
         "params": [
             36000,
@@ -29034,7 +29034,7 @@
             }
         ],
         "gold": 44000,
-        "name": "Trupi smok Helkaizer",
+        "name": "Trupi Smok Helkaiser",
         "note": "穢れ沼",
         "params": [
             60000,
@@ -29203,7 +29203,7 @@
             }
         ],
         "gold": 60000,
-        "name": "Żabia księżniczka",
+        "name": "Żabia Księżniczka",
         "note": "",
         "params": [
             32000,
@@ -29355,7 +29355,7 @@
             }
         ],
         "gold": 0,
-        "name": "Żabi mędrzec",
+        "name": "Żabi Mędrzec",
         "note": "",
         "params": [
             10500,
@@ -29507,7 +29507,7 @@
             }
         ],
         "gold": 0,
-        "name": "Żabi wojownik",
+        "name": "Żabi Wojownik",
         "note": "",
         "params": [
             9500,
@@ -29679,7 +29679,7 @@
             }
         ],
         "gold": 60000,
-        "name": "Długowłosa księżniczka Roszpunka",
+        "name": "Długowłosa Księżniczka Roszpunka",
         "note": "",
         "params": [
             20000,
@@ -29982,7 +29982,7 @@
             }
         ],
         "gold": 60000,
-        "name": "Żabia księżniczka",
+        "name": "Żabia Księżniczka",
         "note": "",
         "params": [
             22000,
@@ -31479,7 +31479,7 @@
             }
         ],
         "gold": 100000,
-        "name": "Królowa bestii Kopciuszek",
+        "name": "Królowa Bestii Kopciuszek",
         "note": "",
         "params": [
             80000,
@@ -31638,7 +31638,7 @@
             }
         ],
         "gold": 78000,
-        "name": "Powóz Demoniej Księżniczki",
+        "name": "Powóz z dyni",
         "note": "",
         "params": [
             60000,
@@ -32032,7 +32032,7 @@
             }
         ],
         "gold": 55000,
-        "name": "Czarna Szpiclinda Lindamea",
+        "name": "Czarna Awangarda Lindamea",
         "note": "",
         "params": [
             54000,
@@ -32192,7 +32192,7 @@
             }
         ],
         "gold": 75000,
-        "name": "Mroczny Arbiter Hein",
+        "name": "Czarny Arbiter Hein",
         "note": "",
         "params": [
             30000,
@@ -32331,7 +32331,7 @@
             }
         ],
         "gold": 75000,
-        "name": "Czarna Sędzina Miranda",
+        "name": "Czarny Kat Miranda",
         "note": "仲間になる",
         "params": [
             30000,
@@ -32512,7 +32512,7 @@
             }
         ],
         "gold": 65000,
-        "name": "Mentor Ezwald",
+        "name": "Czarny Kapelan Ezwald",
         "note": "聖森",
         "params": [
             36000,
@@ -32729,7 +32729,7 @@
             }
         ],
         "gold": 100000,
-        "name": "Czarownica Chaosu Dorota",
+        "name": "Czarodziejka Chaosu Dorota",
         "note": "",
         "params": [
             67000,
@@ -33202,7 +33202,7 @@
             }
         ],
         "gold": 72000,
-        "name": "Sukubowa Bestia Wiktoria",
+        "name": "Bestia Rozpusty Wiktoria",
         "note": "聖森\r\n",
         "params": [
             60000,
@@ -33858,7 +33858,7 @@
             }
         ],
         "gold": 10000,
-        "name": "Ochroniarz Świętej Dziewicy Oks",
+        "name": "Ochroniarz Świętej Dziewicy Ox",
         "note": "骸骨迷宮",
         "params": [
             12000,

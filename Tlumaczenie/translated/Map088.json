@@ -12264,7 +12264,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Zawróć… To zamek dostępny tylko dla zaproszonych na\nbal."
+                                "「Zawróć… To zamek dostępny tylko dla zaproszonych na\n bal.」"
                             ]
                         },
                         {
@@ -12281,7 +12281,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Nieumarły. Jesteś nieproszonym gościem. Nie wiem, jak\nudało ci się tu przedostać, ale nie ma mowy, żebyś\nspotkał Kopciuszek-sama."
+                                "「Nieumarły. Jesteś nieproszonym gościem. Nie wiem, jak\n udało ci się tu przedostać, ale nie ma mowy, żebyś\n spotkał Kopciuszek-sama.」"
                             ]
                         },
                         {
@@ -12298,7 +12298,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Jeśli zamierzasz iść dalej, lepiej przygotuj się na\nchrzest Straconego Imperium."
+                                "「Jeśli zamierzasz iść dalej, lepiej przygotuj się na\n chrzest Straconego Imperium.」"
                             ]
                         },
                         {
@@ -12462,7 +12462,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Nieumarły. Jesteś nieproszonym gościem. Nie wiem, jak\nsię tu przedostałeś, ale nie pozwolę ci spotkać się z\nKopciuszek-sama."
+                                "「Nieumarły. Jesteś nieproszonym gościem. Nie wiem, jak\n się tu przedostałeś, ale nie pozwolę ci spotkać się z\n Kopciuszek-sama.」"
                             ]
                         },
                         {
@@ -12479,7 +12479,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Zawróć… To zamek, do którego mogą wejść tylko osoby\nzaproszone na bal."
+                                "「Zawróć… To zamek, do którego mogą wejść tylko osoby\n zaproszone na bal.」"
                             ]
                         },
                         {
@@ -12496,7 +12496,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Jeśli pójdziesz dalej, czeka cię chrzest Zaginionego\nImperium."
+                                "「Jeśli pójdziesz dalej, czeka cię chrzest Zaginionego\n Imperium.」"
                             ]
                         },
                         {
@@ -12660,7 +12660,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Nieumarły. Jesteś nieproszonym gościem. Nie wiem, jak\nsię tu przedostałeś, ale nie pozwolę ci spotkać się z\nKopciuszek-sama."
+                                "「Nieumarły. Jesteś nieproszonym gościem. Nie wiem, jak\n się tu przedostałeś, ale nie pozwolę ci spotkać się z\n Kopciuszek-sama.」"
                             ]
                         },
                         {
@@ -12677,7 +12677,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Zawróć… To zamek, do którego mogą wejść tylko osoby\nzaproszone na bal."
+                                "「Zawróć… To zamek, do którego mogą wejść tylko osoby\n zaproszone na bal.」"
                             ]
                         },
                         {
@@ -12694,7 +12694,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Jeśli pójdziesz dalej, czeka cię chrzest Zaginionego\nImperium."
+                                "「Jeśli pójdziesz dalej, czeka cię chrzest Zaginionego\n Imperium.」"
                             ]
                         },
                         {

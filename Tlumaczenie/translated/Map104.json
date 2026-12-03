@@ -76,7 +76,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Na półce wyryto litery."
+                                "Na półce z książkami wyryto litery."
                             ]
                         },
                         {
@@ -138,7 +138,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Włożyłeś posiadaną baśń na półkę."
+                                "Włożyłeś baśń na półkę."
                             ]
                         },
                         {
@@ -186,7 +186,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Nie posiadasz jeszcze tej baśni…"
+                                "Nie masz jeszcze tej baśni…"
                             ]
                         },
                         {
@@ -664,7 +664,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Na półce wyryto litery."
+                                "Na półce z książkami wyryto litery."
                             ]
                         },
                         {
@@ -726,7 +726,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Włożyłeś posiadaną baśń na półkę."
+                                "Włożyłeś baśń na półkę."
                             ]
                         },
                         {
@@ -774,7 +774,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Jeszcze nie masz tej baśni…"
+                                "Nie masz jeszcze tej baśni…"
                             ]
                         },
                         {
@@ -958,7 +958,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Na półce wyryto litery."
+                                "Na półce z książkami wyryto litery."
                             ]
                         },
                         {
@@ -1020,7 +1020,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Włożyłeś posiadaną bajkę do półki."
+                                "Włożyłeś baśń na półkę."
                             ]
                         },
                         {
@@ -1068,7 +1068,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Nie masz jeszcze tej bajki…"
+                                "Nie masz jeszcze tej baśni…"
                             ]
                         },
                         {
@@ -1252,7 +1252,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Na półce wyryto litery."
+                                "Na półce z książkami wyryto litery."
                             ]
                         },
                         {
@@ -1314,7 +1314,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Wkładasz posiadaną baśń na półkę."
+                                "Włożyłeś baśń na półkę."
                             ]
                         },
                         {
@@ -1362,7 +1362,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Nie posiadasz jeszcze tej baśni…"
+                                "Nie masz jeszcze tej baśni…"
                             ]
                         },
                         {
@@ -1608,7 +1608,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Wkładasz posiadaną bajkę na półkę."
+                                "Włożyłeś baśń na półkę."
                             ]
                         },
                         {
@@ -1656,7 +1656,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Nie masz jeszcze tej bajki…"
+                                "Nie masz jeszcze tej baśni…"
                             ]
                         },
                         {
@@ -1902,7 +1902,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Umieściłeś posiadaną baśń na półce."
+                                "Włożyłeś baśń na półkę."
                             ]
                         },
                         {
@@ -1950,7 +1950,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Nie posiadasz jeszcze tej baśni…"
+                                "Nie masz jeszcze tej baśni…"
                             ]
                         },
                         {
@@ -2028,7 +2028,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\c[2]Baśń【Czarnoksiężnik z Oz】\\c[0]"
+                                "\\c[2]Baśń【Czarnoksiężnik z Krainy Oz】\\c[0]"
                             ]
                         },
                         {
@@ -2196,7 +2196,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Wkładasz posiadaną baśń na półkę."
+                                "Włożyłeś baśń na półkę."
                             ]
                         },
                         {
@@ -2428,7 +2428,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Na półce wyryto napis."
+                                "Na półce z książkami wyryto litery."
                             ]
                         },
                         {
@@ -2490,7 +2490,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Wkładasz posiadaną bajkę na półkę."
+                                "Włożyłeś baśń na półkę."
                             ]
                         },
                         {
@@ -2538,7 +2538,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "Nie posiadasz jeszcze tej bajki…"
+                                "Nie masz jeszcze tej baśni…"
                             ]
                         },
                         {
@@ -3064,7 +3064,7 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "「Chichichichi……」"
+                                "「Hihihihihi……」"
                             ]
                         },
                         {

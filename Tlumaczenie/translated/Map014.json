@@ -809,7 +809,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Kim jesteś?"
+                                "「Ty, Kto?」"
                             ]
                         },
                         {
@@ -833,7 +833,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Chcesz wzmocnić broń? Daj mi kamień, a ja to zrobię."
+                                "「Chcesz silna broń? Daj kamień, ja robić silna.」"
                             ]
                         },
                         {
@@ -923,7 +923,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「Wzmocnić broń?」"
+                                "「Zrobić silna broń?」"
                             ]
                         },
                         {
@@ -974,7 +974,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「Wracaj. Zawsze czekam.」"
+                                "「Wróć. ja czekać. Zawsze.」"
                             ]
                         },
                         {
@@ -1026,7 +1026,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "「…Ty, dlaczego tu jesteś…」"
+                                "「…Ty, dlaczego…」"
                             ]
                         },
                         {
