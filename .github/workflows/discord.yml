@@ -25,18 +25,18 @@ jobs:
                 title: "Aktualizacja spolszczenia",
                 description: (
                   "**Zmiany:**\n" +
-                  " • " + ($message | split("\n") | .[0]) + "\n" +
+                  " " + ($message | split("\n") | .[0]) + "\n" +
                   (
                     ($message | split("\n") | .[1:] | join("\n") | ltrimstr("\n")) as $description |
                     if ($description | length) > 0 then
-                      ">  *" + ($description | gsub("\n"; "\n> • ")) + "*\n\n"
+                      ">  *" + ($description | gsub("\n"; "\n>  ")) + "*\n\n"
                     else
                       "\n"
                     end
                   ) +
                   "[Szczegóły na GitHubie](" + $url + ") - Zaktualizuj za pomocą Patchera"
                 ),
-                color: 3447003,
+                color: 15158332,
                 footer: {
                   text: "MugiQ84 / Bs-Spolszczenie"
                 },
